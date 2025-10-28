@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "metodologia": "Proporcional por especialidad con m\u00ednimos configurables.",
+  "minimos": {
+    "Medicina General": 10,
+    "Pediatr\u00eda": 6,
+    "Ginecolog\u00eda": 6
+  }
+}

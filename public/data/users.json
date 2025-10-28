@@ -1,0 +1,20 @@
+[
+  {
+    "id": "u-admin",
+    "nombre": "Admin Demo",
+    "email": "admin@demo.local",
+    "password": "Admin123!",
+    "rol": "Admin",
+    "especialidad": "",
+    "centro": "Central"
+  },
+  {
+    "id": "u-auditor",
+    "nombre": "Auditor Demo",
+    "email": "auditor@demo.local",
+    "password": "Auditor123!",
+    "rol": "Auditor",
+    "especialidad": "Medicina General",
+    "centro": "CM KENNEDY"
+  }
+]

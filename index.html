@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auditoría Médica - Demo</title>
+    <meta name="description" content="SPA demo de auditoría médica mensual (UI sin backend)" />
+    <style>
+      /* Minimal reset + layout */
+      *{box-sizing:border-box} html,body,#root{height:100%} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#f8fafc}
+      .app{display:flex;height:100%}
+      .sidebar{width:260px;background:#0b4a6f;color:#e2e8f0;padding:12px 8px}
+      .sidebar h1{font-size:16px;margin:12px 8px}
+      .nav a{display:block;padding:10px 12px;margin:6px 4px;border-radius:8px;color:#e2e8f0;text-decoration:none}
+      .nav a.active, .nav a:hover{background:#0ea5e9;color:white}
+      header{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:12px 16px;border-bottom:1px solid #e2e8f0;background:white;position:sticky;top:0;z-index:1}
+      main{flex:1;overflow:auto;background:#f8fafc}
+      .container{padding:16px 20px}
+      .card{background:white;padding:14px;border-radius:12px;border:1px solid #e2e8f0}
+      .row{display:grid;gap:14px}
+      .row.cols-2{grid-template-columns: repeat(2, minmax(0, 1fr));}
+      .row.cols-3{grid-template-columns: repeat(3, minmax(0, 1fr));}
+      .row.cols-4{grid-template-columns: repeat(4, minmax(0, 1fr));}
+      .btn{display:inline-flex;align-items:center;gap:6px;background:#0ea5e9;color:white;border:none;border-radius:8px;padding:8px 12px;cursor:pointer}
+      .btn.secondary{background:#334155}
+      .btn.ghost{background:transparent;color:#0ea5e9;border:1px solid #0ea5e9}
+      .input, select{padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;background:white}
+      .kpi{display:flex;align-items:center;justify-content:space-between}
+      .kpi .value{font-size:24px;font-weight:700}
+      .kpi .meta{font-size:12px;color:#475569}
+      .badge{padding:2px 8px;border-radius:999px;font-size:12px}
+      .green{background:#dcfce7;color:#166534;border:1px solid #86efac}
+      .yellow{background:#fef9c3;color:#92400e;border:1px solid #fde68a}
+      .red{background:#fee2e2;color:#991b1b;border:1px solid #fecaca}
+      .table{width:100%;border-collapse:collapse}
+      .table th,.table td{border-bottom:1px solid #e2e8f0;padding:8px;text-align:left}
+      .table th{background:#f1f5f9;font-weight:600}
+      .toast{position:fixed;bottom:16px;right:16px;background:#111827;color:white;padding:10px 12px;border-radius:8px;opacity:.95}
+      .drawer{position:fixed;right:0;top:0;height:100%;width:420px;background:white;border-left:1px solid #e2e8f0;box-shadow:-6px 0 20px rgba(2,6,23,.1);padding:14px;overflow:auto}
+      .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+      .kanban{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+      .kanban .col{background:#f1f5f9;border:1px dashed #cbd5e1;border-radius:10px;padding:8px}
+      .kanban .item{background:white;border:1px solid #e2e8f0;border-radius:8px;padding:8px;margin-bottom:8px}
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

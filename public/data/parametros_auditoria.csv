@@ -1,0 +1,6 @@
+id,categoria,parametro,clave_kpi,descripcion
+sv_comp,Registo Clínico,Signos vitales completos,signos_vitales_completos,PA/FC/FR/Tº/SpO2 ordenados y registrados
+hc_comp,Registo Clínico,Historia clínica completa,,Registro clínico: anamnesis, examen físico, diagnóstico y plan
+diag_pert,Diagnóstico,Pertinencia de exámenes complementarios,pertinencia_examenes,Exámenes solicitados justificados
+guias,Diagnóstico,Adherencia a guías clínicas,adherencia_guias,Guías de práctica clínica aplicadas al caso
+fup,Plan de Manejo,Plan y seguimiento adecuados,,Plan consistente con diagnóstico y riesgos
